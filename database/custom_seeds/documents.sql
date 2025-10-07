@@ -1,0 +1,4 @@
+SET FOREIGN_KEY_CHECKS=0;
+INSERT INTO `documents` (`id`, `tenant_id`, `document_name`, `document_id`, `version`, `category_id`, `short_description`, `document_description`, `previous_version`, `classification`, `file`, `file_cloudinary_id`, `uploader`, `upload_date`, `hod`, `owner`, `owner_department_id`, `reviewer`, `approver`, `rejected_by`, `rejected_from`, `current_stage`, `current_status`, `effective_on`, `created_by`, `updated_by`, `created_at`, `updated_at`) VALUES
+(2, 8, 'test', '8998', '8997', 1, 'test', '<p>test</p>', 'No', 'Public', '', '', 29, '2024-09-28', 19, 29, 56, 19, 29, NULL, NULL, 'published', 'Published', '2024-09-28', 29, 29, '2024-09-28 12:25:59', '2024-09-28 12:44:22');
+SET FOREIGN_KEY_CHECKS=1;

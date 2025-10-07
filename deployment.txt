@@ -1,0 +1,5 @@
+Deployment Tasks
+1) vendor/spatie/laravel-permission/src/Models/Role.php
+	- add 
+		use App\Traits\FilterByTenant;
+		use FilterByTenant;
